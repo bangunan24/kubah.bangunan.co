@@ -1,52 +1,54 @@
 testimonials:
   - avatar: /images/admin/avatar1.png
-    name: Deni
+    name: Rio
     message: >-
       Saya memesan kubah enamel dari kubah.bangunan.co dan hasilnya memenuhi
-      harapan. Proses pemasangannya rapi dan kubahnya unggul.
-    response: Kami sangat menghargai kepercayaan Anda
+      harapan. Proses pemasangannya efisien dan kubahnya tahan lama.
+    response: >-
+      Terima kasih atas kepercayaan Anda! Kami senang dapat menyediakan kubah
+      terbaik untuk masjid Anda.
     rating: 5
   - avatar: /images/admin/avatar2.png
-    name: Dewi
+    name: Lina
     message: >-
-      Saya terkesan dengan bantuan dari kubah.bangunan.co dalam memilih kubah
+      Saya sangat puas dengan bantuan dari kubah.bangunan.co dalam memilih kubah
       yang cocok untuk masjid kami.
     response: >-
       Kami sangat menghargai ulasan Anda. Senang mendengar bahwa Anda puas
       dengan kubah masjid dari kami.
     rating: 5
   - avatar: /images/admin/avatar3.png
-    name: Ali
+    name: Agus
     message: >-
-      Saya sangat puas dengan kubah GRC dari kubah.bangunan.co. Proses pembelian
+      Saya terkesan dengan kubah GRC dari kubah.bangunan.co. Proses pembelian
       dan pengirimannya mudah dan hasilnya hebat.
     response: >-
-      Terima kasih! Kami berkomitmen untuk menyediakan kubah masjid berkualitas
+      Terima kasih! Kami berkomitmen untuk menyediakan kubah masjid terbaik
       dengan pelayanan prima.
     rating: 5
   - avatar: /images/admin/avatar4.png
-    name: Wawan
+    name: Ari
     message: >-
-      Kubah beton dari kubah.bangunan.co kokoh dan pemasangannya cepat sesuai
-      kebutuhan proyek kami.
+      Saya sangat puas dengan kubah beton dari kubah.bangunan.co. Mutu kubahnya
+      unggul dan tahan lama untuk konstruksi masjid kami.
     response: >-
-      Senang mendengar Anda puas dengan kubah kami. Terima kasih atas pilihan
-      Anda!
+      Kami sangat menghargai kepercayaan Anda. Terima kasih sudah memilih
+      layanan kami.
     rating: 5
   - avatar: /images/admin/avatar5.png
-    name: Nur
+    name: Fitri
     message: >-
-      Saya terkesan dengan pelayanan dari kubah.bangunan.co. Kubahnya
-      berkualitas dan sesuai dengan keinginan saya.
+      Saya senang dengan pelayanan dari kubah.bangunan.co. Kubahnya tahan lama
+      dan sesuai dengan keinginan saya.
     response: >-
-      Terima kasih! Kami senang dapat membantu Anda mewujudkan proyek masjid
+      Terima kasih! Kami senang dapat melayani Anda mewujudkan proyek masjid
       dengan kubah terbaik.
     rating: 5
   - avatar: /images/admin/avatar6.png
-    name: Rio
+    name: Eko
     message: >-
-      Kubah masjid dari kubah.bangunan.co sangat sesuai dengan kebutuhan
-      konstruksi masjid kami. Proses pengirimannya cepat dan bersih.
+      Kubah masjid dari kubah.bangunan.co sangat sesuai dengan kebutuhan proyek
+      masjid kami. Proses pengirimannya efisien dan rapi.
     response: >-
       Terima kasih telah mempercayakan proyek Anda kepada kami. Kami senang Anda
       puas dengan hasilnya.
